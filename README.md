@@ -1,4 +1,4 @@
-# Hi, I'm Lee
+# Hi, I'm Ferka
 
 Cybersecurity student at the University of Mines and Technology (UMaT), Tarkwa, Ghana. I build full-stack web apps and privacy-focused systems, and I'm looking for remote work.
 
