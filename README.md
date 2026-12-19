@@ -16,7 +16,6 @@ Cybersecurity student at the University of Mines and Technology (UMaT), Tarkwa, 
 - **FL-EHR**: Secure federated learning framework for electronic health records. Hospitals train locally, and a central server aggregates models with differential privacy, Paillier homomorphic encryption and a threat-intelligence check for poisoned updates. Python, FastAPI.
 - **exam-proctor**: Online exam platform with PDF and Word quiz import, and reviewed result release by email. Next.js, Supabase.
 - **provision-shop**: Shop management app with inventory import from Excel, passkey login and automatic database backups. Next.js, TypeScript, SQLite.
-- **Prostate-Cancer-Detection**: Machine learning notebook for prostate cancer detection.
 
 ## Reach me
 
